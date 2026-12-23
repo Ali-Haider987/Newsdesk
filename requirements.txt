@@ -1,0 +1,7 @@
+matplotlib==3.11.2
+nltk==3.10.4
+pandas==3.0.6
+scikit-learn==1.9.1
+spacy==3.8.21
+streamlit==1.69.0
+https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
